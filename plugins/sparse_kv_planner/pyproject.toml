@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mori-sparse-planner"
+version = "0.1.0"
+description = "Optional rank-local sparse KV placement for offline workers"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+
+[tool.setuptools]
+packages = ["mori_sparse_planner"]
